@@ -1,0 +1,13 @@
+# Data
+*.csv
+
+# Model Artifacts
+*.joblib
+*.tar.gz
+*.json
+
+# Python cache
+__pycache__/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
